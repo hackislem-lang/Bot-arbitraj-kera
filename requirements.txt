@@ -1,0 +1,6 @@
+# Basic dependencies for a bot project
+
+requests
+numpy
+pandas
+
